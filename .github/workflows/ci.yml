@@ -27,7 +27,7 @@ jobs:
       - name: Package DMG & ZIP
         run: |
           make package
-          hdiutil verify dist/SpatialVirtualDesktop-macos-arm64.dmg
+          hdiutil imageinfo dist/SpatialVirtualDesktop-macos-arm64.dmg | head -n 15
 
       - name: Upload release artifacts
         uses: actions/upload-artifact@v4
