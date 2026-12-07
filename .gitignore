@@ -1,0 +1,10 @@
+build/
+dist/
+*.o
+*.a
+*.dylib
+*.app/
+*.dmg
+*.zip
+*.dSYM/
+.DS_Store

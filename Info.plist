@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleExecutable</key>
+    <string>SpatialVirtualDesktop</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.track5.SpatialVirtualDesktop</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>SpatialVirtualDesktop</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>0.1.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>13.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHighResolutionCapable</key>
+    <true/>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>SpatialVirtualDesktop captures your virtual displays via ScreenCaptureKit to render them in 3D AR space on XREAL glasses.</string>
+    <key>NSAccessibilityUsageDescription</key>
+    <string>SpatialVirtualDesktop uses Accessibility permissions to keep the mouse cursor off the XREAL renderer display and smooth transitions across virtual displays.</string>
+</dict>
+</plist>

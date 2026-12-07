@@ -1,0 +1,31 @@
+{
+  "display_mode" : "virtual_only",
+  "displays" : [
+    {
+      "anchor_euler_deg" : [
+        0,
+        0,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        0,
+        0.05,
+        -2.42429
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 3.0426464,
+      "hidpi" : true,
+      "id" : "main_ultrawide",
+      "label" : "Ultrawide Focus",
+      "logical_height" : 1080,
+      "logical_width" : 2560,
+      "refresh_hz" : 60,
+      "width_m" : 1.75
+    }
+  ],
+  "name" : "deep_focus_virtual_only",
+  "primary_virtual_display_id" : "main_ultrawide",
+  "tracking_mode" : "3dof",
+  "workspace_zoom_scale" : 1.1600001
+}

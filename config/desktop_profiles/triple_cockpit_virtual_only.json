@@ -1,0 +1,83 @@
+{
+  "display_mode" : "virtual_only",
+  "displays" : [
+    {
+      "anchor_euler_deg" : [
+        -6.3074274,
+        16.425371,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        -0.0035104451,
+        0.6291077,
+        -2.6936078
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 3.153409,
+      "hidpi" : true,
+      "id" : "center_main",
+      "label" : "Center Main",
+      "logical_height" : 1080,
+      "logical_width" : 1920,
+      "refresh_hz" : 60,
+      "width_m" : 1.9691925
+    },
+    {
+      "anchor_euler_deg" : [
+        34,
+        0,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        -1.25,
+        0.05,
+        -1.35
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 0,
+      "hidpi" : true,
+      "id" : "left_wing",
+      "label" : "Left Wing",
+      "layout_2d_hint" : {
+        "relation" : "left_of",
+        "target" : "center_main"
+      },
+      "logical_height" : 1080,
+      "logical_width" : 1920,
+      "refresh_hz" : 60,
+      "width_m" : 1.25
+    },
+    {
+      "anchor_euler_deg" : [
+        -30,
+        0,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        1.12,
+        0.05,
+        -1.35
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 0,
+      "hidpi" : true,
+      "id" : "right_portrait",
+      "label" : "Right Portrait",
+      "layout_2d_hint" : {
+        "relation" : "right_of",
+        "target" : "center_main"
+      },
+      "logical_height" : 1600,
+      "logical_width" : 900,
+      "refresh_hz" : 60,
+      "width_m" : 0.58
+    }
+  ],
+  "name" : "triple_cockpit_virtual_only",
+  "primary_virtual_display_id" : "center_main",
+  "tracking_mode" : "3dof",
+  "workspace_zoom_scale" : 1
+}

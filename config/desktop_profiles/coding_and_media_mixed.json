@@ -1,0 +1,60 @@
+{
+  "display_mode" : "mixed",
+  "displays" : [
+    {
+      "anchor_euler_deg" : [
+        0,
+        -5,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        0,
+        0.28,
+        -1.65
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 2,
+      "hidpi" : true,
+      "id" : "main_curved",
+      "label" : "Curved Widescreen",
+      "layout_2d_hint" : {
+        "relation" : "above",
+        "target" : "physical_main"
+      },
+      "logical_height" : 1080,
+      "logical_width" : 2560,
+      "refresh_hz" : 60,
+      "width_m" : 1.5
+    },
+    {
+      "anchor_euler_deg" : [
+        -24,
+        -4,
+        0
+      ],
+      "anchor_locked" : false,
+      "anchor_pos_m" : [
+        1.08,
+        0.25,
+        -1.48
+      ],
+      "auto_face_user" : true,
+      "curve_radius_m" : 0,
+      "hidpi" : true,
+      "id" : "side_portrait",
+      "label" : "Portrait Docs",
+      "layout_2d_hint" : {
+        "relation" : "right_of",
+        "target" : "main_curved"
+      },
+      "logical_height" : 1600,
+      "logical_width" : 900,
+      "refresh_hz" : 60,
+      "width_m" : 0.56
+    }
+  ],
+  "name" : "coding_and_media_mixed",
+  "tracking_mode" : "3dof",
+  "workspace_zoom_scale" : 0.9999996
+}
