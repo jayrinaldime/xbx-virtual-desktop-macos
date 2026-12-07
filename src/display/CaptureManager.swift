@@ -381,7 +381,7 @@ public final class CaptureManager {
             slot: slot
         )
         let queue = DispatchQueue(
-            label: "com.track5.SpatialVirtualDesktop.capture.\(spec.id)",
+            label: "com.xbx.SpatialVirtualDesktop.capture.\(spec.id)",
             qos: .userInteractive
         )
 

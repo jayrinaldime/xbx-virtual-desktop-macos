@@ -32,7 +32,7 @@
 @property(nonatomic, readonly) CGDirectDisplayID displayID;
 @end
 
-static NSString *const kSVDVirtualDisplayErrorDomain = @"com.track5.SpatialVirtualDesktop.Display";
+static NSString *const kSVDVirtualDisplayErrorDomain = @"com.xbx.SpatialVirtualDesktop.Display";
 
 static const uint32_t kMinLogicalDimension = 320;
 static const uint32_t kMaxLogicalDimension = 7680;
